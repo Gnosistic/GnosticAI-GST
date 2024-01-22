@@ -27,7 +27,7 @@ st.set_page_config(page_title='🔗 Gnostic AI:')
 st.title('🔗 Customs Chat')
 st.info("All about Indian Customs")
 # Query text
-query_text = st.text_input('Enter your query:', placeholder = 'Please enter brief facts of your question:')
+query_text = st.text_area('Enter your query:', placeholder = 'Please enter brief facts of your question:')
 st.info("Developed by Suvir Misra")
 # Form input and query
 # an array of response single
