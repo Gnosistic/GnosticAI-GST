@@ -1,6 +1,6 @@
 import streamlit as st
 from langchain.chains import RetrievalQA
-from langchain.llms import OpenAI
+from langchain.llms import Cohere
 from langchain.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 
