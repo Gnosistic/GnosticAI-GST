@@ -26,7 +26,7 @@ def generate_response(query_text):
         return  answer, docs
 
 # Page title
-st.set_page_config(page_title='🔗 Gnostic AI:')
+st.set_page_config(page_title='⚓️ Gnostic AI:')
 st.title('🔗 Customs Chat')
 st.info("Indian Customs Legal Helpline")
 # Query text
