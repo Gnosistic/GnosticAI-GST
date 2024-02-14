@@ -31,7 +31,7 @@ st.title('🔗 Customs Chat')
 st.info("Indian Customs Legal Helpline")
 # Query text
 query_text = st.text_area('Enter your query:', placeholder = 'Please enter brief facts of your question:', height=200, max_chars=600)
-st.info("Developed by Suvir Misra")
+st.info("Developed by Suvir Misra, IRS(IT)")
 # Form input and query
 # an array of response single
 result = []
