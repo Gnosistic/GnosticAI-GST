@@ -16,7 +16,7 @@ llm = ChatOpenAI(model_name="gpt-3.5-turbo", openai_api_key=OPENAI_API_KEY)
 def generate_response(query_text):
         embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
         #embeddings = OpenAIEmbeddings(openai_api_key=openai_api_key)
-        dbFaiss = FAISS.load_local(DB_FAISS_PATH, embeddings)
+        dbFaiss = FAISS.load_local(DB_FAISS_PATH, embeddings, allow_dangerous_deserialization=True)
         # Create retriever interface to retrieve top 4 results of vector search
         retrieverFaiss = dbFaiss.as_retriever(search_kwargs={"k": 4})
         print("Create QA chain")
