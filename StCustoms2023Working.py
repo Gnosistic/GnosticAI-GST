@@ -27,11 +27,11 @@ def generate_response(query_text):
 
 # Page title
 st.set_page_config(page_title='⚓️ Gnostic AI:')
-st.title('⚓️ Customs Chat')
+st.title('⚓️ Customs Query Solver')
 st.info("Indian Customs Legal Helpline")
 # Query text
 query_text = st.text_area('Enter your query:', placeholder = 'Please enter brief facts of your question:', height=200, max_chars=600)
-st.info("Developed by Suvir Misra, IRS(IT)👮🏻")
+st.info("Developed by Suvir Misra, worked Principal Commissioner, CGST👮🏻")
 # Form input and query
 # an array of response single
 result = []
